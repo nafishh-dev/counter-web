@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Counter App</title>
+</head>
+<body>
+    <div class="container">
+        <!-- Dark Mode Toggle -->
+        <div class="topBar">
+            <button id="darkModeToggle" class="darkModeBtn">🌙 Dark Mode</button>
+        </div>
+
+        <!-- Main Counter Display -->
+        <label id="counter" class="counterDisplay">0</label>
+        
+        <!-- Input Controls -->
+        <div class="controlsContainer">
+            <div class="inputContainer">
+                <label for="incrementValue">Increment by:</label>
+                <input type="number" id="incrementValue" value="1" min="1" max="100">
+            </div>
+            
+            <div class="inputContainer">
+                <label for="minLimit">Min limit:</label>
+                <input type="number" id="minLimit" value="" placeholder="None">
+            </div>
+            
+            <div class="inputContainer">
+                <label for="maxLimit">Max limit:</label>
+                <input type="number" id="maxLimit" value="" placeholder="None">
+            </div>
+        </div>
+
+        <!-- Preset Buttons -->
+        <div class="presetContainer">
+            <p class="presetLabel">Quick increment:</p>
+            <button class="presetBtn" data-value="1">+1</button>
+            <button class="presetBtn" data-value="5">+5</button>
+            <button class="presetBtn" data-value="10">+10</button>
+            <button class="presetBtn" data-value="100">+100</button>
+        </div>
+        
+        <!-- Main Buttons -->
+        <div class="containerBtn">
+            <button id="increaseBtn" class="buttons">Increase by 1</button>
+            <button id="resetBtn" class="buttons">Reset</button> 
+            <button id="decreaseBtn" class="buttons">Decrease by 1</button>
+        </div>
+
+        <!-- History and Statistics -->
+        <div class="historyContainer">
+            <h3>Statistics</h3>
+            <p>Total increases: <span id="totalIncreases">0</span></p>
+            <p>Total decreases: <span id="totalDecreases">0</span></p>
+            <p>Total changes: <span id="totalChanges">0</span></p>
+            <button id="clearStatsBtn" class="clearBtn">Clear Stats</button>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
